@@ -1,0 +1,51 @@
+{
+  "milestone": "M2_self_distill_data",
+  "gpu": "NVIDIA L4",
+  "train_pool_size": 1500,
+  "val_pool_size": 200,
+  "zero_test_overlap_verified": true,
+  "sft_verified_count": 1307,
+  "overall_yield_rate": 0.8719,
+  "by_tier": {
+    "complex_ref_or_combinator": {
+      "attempted": 512,
+      "accepted": 410,
+      "yield_rate": 0.8008
+    },
+    "numeric_or_length_bounds": {
+      "attempted": 302,
+      "accepted": 276,
+      "yield_rate": 0.9139
+    },
+    "regex_pattern": {
+      "attempted": 435,
+      "accepted": 394,
+      "yield_rate": 0.9057
+    },
+    "simple_object": {
+      "attempted": 250,
+      "accepted": 227,
+      "yield_rate": 0.908
+    }
+  },
+  "status_breakdown": {
+    "accepted": 1307,
+    "rejected_json_parse": 29,
+    "rejected_schema_required": 28,
+    "rejected_schema_oneOf": 20,
+    "rejected_schema_additionalProperties": 2,
+    "rejected_empty_stub": 58,
+    "rejected_loop": 25,
+    "rejected_schema_type": 13,
+    "rejected_schema_maxLength": 3,
+    "rejected_schema_pattern": 5,
+    "rejected_schema_minLength": 3,
+    "rejected_schema_multipleOf": 2,
+    "rejected_schema_None": 1,
+    "rejected_schema_anyOf": 3
+  },
+  "source_mode_breakdown": {
+    "xgrammar": 1487,
+    "unconstrained_fallback": 12
+  }
+}

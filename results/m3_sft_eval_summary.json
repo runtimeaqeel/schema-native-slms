@@ -1,0 +1,58 @@
+{
+  "milestone": "M3_sft_unconstrained_300",
+  "gpu": "NVIDIA L4",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter_path": "/content/drive/MyDrive/schema_slm_project/checkpoints/m3_qwen15b_sft_lora",
+  "train_stats": {
+    "train_samples": 1306,
+    "epochs": 2,
+    "global_steps": 164,
+    "final_train_loss": 0.1704,
+    "train_time_min": 27.9
+  },
+  "eval": {
+    "mode": "sft_unconstrained",
+    "num_schemas": 300,
+    "json_valid_rate": 0.9733,
+    "schema_valid_rate": 0.7533,
+    "loop_count": 2,
+    "avg_empty_str_ratio": 0.056,
+    "avg_latency_s": 3.762,
+    "p50_latency_s": 2.444,
+    "p95_latency_s": 11.473,
+    "tokens_per_sec": 24.83,
+    "by_tier": {
+      "complex_ref_or_combinator": {
+        "count": 75,
+        "json_valid_rate": 0.9867,
+        "schema_valid_rate": 0.64
+      },
+      "numeric_or_length_bounds": {
+        "count": 75,
+        "json_valid_rate": 0.9733,
+        "schema_valid_rate": 0.92
+      },
+      "regex_pattern": {
+        "count": 75,
+        "json_valid_rate": 0.9733,
+        "schema_valid_rate": 0.56
+      },
+      "simple_object": {
+        "count": 75,
+        "json_valid_rate": 0.96,
+        "schema_valid_rate": 0.8933
+      }
+    },
+    "error_taxonomy": {
+      "pattern_or_format": 28,
+      "loop_truncation": 2,
+      "json_syntax_error": 5,
+      "required_missing": 10,
+      "bounds_or_enum": 13,
+      "type_mismatch": 6,
+      "other_minProperties": 1,
+      "combinator_violation": 8,
+      "max_token_truncation": 1
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "milestone": "M4b_failure_mined_grpo_300",
+  "gpu": "NVIDIA L4",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter_path": "/content/drive/MyDrive/schema_slm_project/checkpoints/m4b_qwen15b_grpo_mined_lora",
+  "train_stats": {
+    "mined_dataset_size": 359,
+    "max_steps": 200,
+    "global_steps": 200,
+    "train_time_min": 112.79,
+    "logs_saved_to": "/content/drive/MyDrive/schema_slm_project/results/m4b_train_logs.json"
+  },
+  "results": {
+    "m4b_unconstrained": {
+      "mode": "m4b_unconstrained",
+      "num_schemas": 300,
+      "compile_failures": 0,
+      "json_valid_rate": 0.98,
+      "schema_valid_rate": 0.8367,
+      "loop_count": 2,
+      "avg_empty_str_ratio": 0.0109,
+      "avg_latency_s": 3.469,
+      "p50_latency_s": 2.261,
+      "p95_latency_s": 11.095,
+      "tokens_per_sec": 24.78,
+      "by_tier": {
+        "complex_ref_or_combinator": {
+          "count": 75,
+          "json_valid_rate": 0.9867,
+          "schema_valid_rate": 0.8
+        },
+        "numeric_or_length_bounds": {
+          "count": 75,
+          "json_valid_rate": 0.9867,
+          "schema_valid_rate": 0.8667
+        },
+        "regex_pattern": {
+          "count": 75,
+          "json_valid_rate": 0.9733,
+          "schema_valid_rate": 0.7867
+        },
+        "simple_object": {
+          "count": 75,
+          "json_valid_rate": 0.9733,
+          "schema_valid_rate": 0.8933
+        }
+      },
+      "error_taxonomy": {
+        "pattern_or_format": 14,
+        "loop_truncation": 2,
+        "required_missing": 13,
+        "type_mismatch": 5,
+        "bounds_or_enum": 8,
+        "json_syntax_error": 4,
+        "combinator_violation": 3
+      }
+    },
+    "m4b_plus_xgrammar": {
+      "mode": "m4b_plus_xgrammar",
+      "num_schemas": 300,
+      "compile_failures": 3,
+      "json_valid_rate": 0.98,
+      "schema_valid_rate": 0.9533,
+      "loop_count": 2,
+      "avg_empty_str_ratio": 0.0084,
+      "avg_latency_s": 3.852,
+      "p50_latency_s": 2.307,
+      "p95_latency_s": 12.557,
+      "tokens_per_sec": 24.11,
+      "by_tier": {
+        "complex_ref_or_combinator": {
+          "count": 75,
+          "json_valid_rate": 0.9733,
+          "schema_valid_rate": 0.9067
+        },
+        "numeric_or_length_bounds": {
+          "count": 75,
+          "json_valid_rate": 0.9867,
+          "schema_valid_rate": 0.9867
+        },
+        "regex_pattern": {
+          "count": 75,
+          "json_valid_rate": 0.9867,
+          "schema_valid_rate": 0.9733
+        },
+        "simple_object": {
+          "count": 75,
+          "json_valid_rate": 0.9733,
+          "schema_valid_rate": 0.9467
+        }
+      },
+      "error_taxonomy": {
+        "loop_truncation": 2,
+        "required_missing": 4,
+        "xgrammar_compile_error": 3,
+        "type_mismatch": 2,
+        "max_token_truncation": 1,
+        "combinator_violation": 2
+      }
+    }
+  }
+}

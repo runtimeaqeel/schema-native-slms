@@ -1,0 +1,201 @@
+{
+  "milestone": "M5b_smollm2_generalization_300",
+  "gpu": "NVIDIA L4",
+  "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+  "sft_stats": {
+    "global_steps": 164,
+    "final_loss": 0.3268,
+    "train_min": 27.68
+  },
+  "grpo_stats": {
+    "mined_size": 334,
+    "global_steps": 150,
+    "train_min": 96.58
+  },
+  "results": {
+    "base_unconstrained": {
+      "mode": "smollm2_base_unconstrained",
+      "num_schemas": 300,
+      "compile_failures": 0,
+      "json_valid_rate": 0.82,
+      "schema_valid_rate": 0.3867,
+      "loop_count": 10,
+      "avg_empty_str_ratio": 0.0034,
+      "avg_latency_s": 9.951,
+      "p50_latency_s": 5.668,
+      "p95_latency_s": 24.9,
+      "tokens_per_sec": 30.89,
+      "by_tier": {
+        "complex_ref_or_combinator": {
+          "count": 75,
+          "json_valid_rate": 0.7067,
+          "schema_valid_rate": 0.3467
+        },
+        "numeric_or_length_bounds": {
+          "count": 75,
+          "json_valid_rate": 0.9067,
+          "schema_valid_rate": 0.56
+        },
+        "regex_pattern": {
+          "count": 75,
+          "json_valid_rate": 0.7867,
+          "schema_valid_rate": 0.2933
+        },
+        "simple_object": {
+          "count": 75,
+          "json_valid_rate": 0.88,
+          "schema_valid_rate": 0.3467
+        }
+      },
+      "error_taxonomy": {
+        "type_mismatch": 31,
+        "required_missing": 48,
+        "max_token_truncation": 43,
+        "combinator_violation": 7,
+        "loop_truncation": 10,
+        "pattern_or_format": 21,
+        "additional_properties": 14,
+        "bounds_or_enum": 8,
+        "json_syntax_error": 1,
+        "other_multipleOf": 1
+      }
+    },
+    "base_plus_xgrammar": {
+      "mode": "smollm2_base_xgrammar",
+      "num_schemas": 300,
+      "compile_failures": 3,
+      "json_valid_rate": 0.9133,
+      "schema_valid_rate": 0.8567,
+      "loop_count": 8,
+      "avg_empty_str_ratio": 0.0053,
+      "avg_latency_s": 6.296,
+      "p50_latency_s": 3.166,
+      "p95_latency_s": 25.241,
+      "tokens_per_sec": 30.19,
+      "by_tier": {
+        "complex_ref_or_combinator": {
+          "count": 75,
+          "json_valid_rate": 0.88,
+          "schema_valid_rate": 0.72
+        },
+        "numeric_or_length_bounds": {
+          "count": 75,
+          "json_valid_rate": 0.9333,
+          "schema_valid_rate": 0.92
+        },
+        "regex_pattern": {
+          "count": 75,
+          "json_valid_rate": 0.8933,
+          "schema_valid_rate": 0.8667
+        },
+        "simple_object": {
+          "count": 75,
+          "json_valid_rate": 0.9467,
+          "schema_valid_rate": 0.92
+        }
+      },
+      "error_taxonomy": {
+        "max_token_truncation": 15,
+        "loop_truncation": 8,
+        "combinator_violation": 3,
+        "required_missing": 5,
+        "xgrammar_compile_error": 3,
+        "type_mismatch": 7,
+        "other_multipleOf": 1,
+        "other_uniqueItems": 1
+      }
+    },
+    "grpo_unconstrained": {
+      "mode": "smollm2_grpo_unconstrained",
+      "num_schemas": 300,
+      "compile_failures": 0,
+      "json_valid_rate": 0.9667,
+      "schema_valid_rate": 0.7633,
+      "loop_count": 3,
+      "avg_empty_str_ratio": 0.0164,
+      "avg_latency_s": 3.966,
+      "p50_latency_s": 2.236,
+      "p95_latency_s": 13.364,
+      "tokens_per_sec": 30.21,
+      "by_tier": {
+        "complex_ref_or_combinator": {
+          "count": 75,
+          "json_valid_rate": 0.9467,
+          "schema_valid_rate": 0.6533
+        },
+        "numeric_or_length_bounds": {
+          "count": 75,
+          "json_valid_rate": 0.9867,
+          "schema_valid_rate": 0.8667
+        },
+        "regex_pattern": {
+          "count": 75,
+          "json_valid_rate": 0.9333,
+          "schema_valid_rate": 0.64
+        },
+        "simple_object": {
+          "count": 75,
+          "json_valid_rate": 1.0,
+          "schema_valid_rate": 0.8933
+        }
+      },
+      "error_taxonomy": {
+        "pattern_or_format": 18,
+        "type_mismatch": 12,
+        "loop_truncation": 3,
+        "max_token_truncation": 4,
+        "other_minProperties": 1,
+        "required_missing": 13,
+        "bounds_or_enum": 13,
+        "combinator_violation": 3,
+        "json_syntax_error": 3,
+        "other_multipleOf": 1
+      }
+    },
+    "grpo_plus_xgrammar": {
+      "mode": "smollm2_grpo_plus_xgrammar",
+      "num_schemas": 300,
+      "compile_failures": 3,
+      "json_valid_rate": 0.96,
+      "schema_valid_rate": 0.9167,
+      "loop_count": 5,
+      "avg_empty_str_ratio": 0.0154,
+      "avg_latency_s": 4.281,
+      "p50_latency_s": 2.409,
+      "p95_latency_s": 13.863,
+      "tokens_per_sec": 29.3,
+      "by_tier": {
+        "complex_ref_or_combinator": {
+          "count": 75,
+          "json_valid_rate": 0.8667,
+          "schema_valid_rate": 0.7467
+        },
+        "numeric_or_length_bounds": {
+          "count": 75,
+          "json_valid_rate": 1.0,
+          "schema_valid_rate": 0.9867
+        },
+        "regex_pattern": {
+          "count": 75,
+          "json_valid_rate": 0.9867,
+          "schema_valid_rate": 0.9733
+        },
+        "simple_object": {
+          "count": 75,
+          "json_valid_rate": 0.9867,
+          "schema_valid_rate": 0.96
+        }
+      },
+      "error_taxonomy": {
+        "loop_truncation": 5,
+        "max_token_truncation": 4,
+        "required_missing": 6,
+        "xgrammar_compile_error": 3,
+        "type_mismatch": 3,
+        "bounds_or_enum": 2,
+        "combinator_violation": 1,
+        "other_multipleOf": 1
+      }
+    }
+  }
+}

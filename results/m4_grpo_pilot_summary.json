@@ -1,0 +1,58 @@
+{
+  "milestone": "M4_grpo_pilot_300",
+  "gpu": "NVIDIA L4",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "init_from": "/content/drive/MyDrive/schema_slm_project/checkpoints/m3_qwen15b_sft_lora",
+  "adapter_path": "/content/drive/MyDrive/schema_slm_project/checkpoints/m4_qwen15b_grpo_pilot_lora",
+  "train_stats": {
+    "max_steps": 150,
+    "global_steps": 150,
+    "train_time_min": 100.93,
+    "logs_saved_to": "/content/drive/MyDrive/schema_slm_project/results/m4_pilot_train_logs.json"
+  },
+  "eval": {
+    "mode": "grpo_pilot_unconstrained",
+    "num_schemas": 300,
+    "json_valid_rate": 0.98,
+    "schema_valid_rate": 0.7633,
+    "loop_count": 2,
+    "avg_empty_str_ratio": 0.0532,
+    "avg_latency_s": 3.728,
+    "p50_latency_s": 2.45,
+    "p95_latency_s": 11.6,
+    "tokens_per_sec": 24.85,
+    "by_tier": {
+      "complex_ref_or_combinator": {
+        "count": 75,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 0.68
+      },
+      "numeric_or_length_bounds": {
+        "count": 75,
+        "json_valid_rate": 0.9733,
+        "schema_valid_rate": 0.92
+      },
+      "regex_pattern": {
+        "count": 75,
+        "json_valid_rate": 0.9867,
+        "schema_valid_rate": 0.56
+      },
+      "simple_object": {
+        "count": 75,
+        "json_valid_rate": 0.96,
+        "schema_valid_rate": 0.8933
+      }
+    },
+    "error_taxonomy": {
+      "pattern_or_format": 28,
+      "loop_truncation": 2,
+      "json_syntax_error": 4,
+      "required_missing": 9,
+      "bounds_or_enum": 13,
+      "type_mismatch": 5,
+      "other_minProperties": 1,
+      "combinator_violation": 8,
+      "additional_properties": 1
+    }
+  }
+}

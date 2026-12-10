@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+checkpoints/
+*.safetensors
+*.bin
+*.jsonl
+.DS_Store

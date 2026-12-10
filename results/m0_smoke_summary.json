@@ -1,0 +1,31 @@
+{
+  "milestone": "M0_smoke_test",
+  "gpu": "Tesla T4",
+  "vram_gb": 14.6,
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "dataset_splits": {
+    "train": 5754,
+    "val": 937,
+    "test": 2867
+  },
+  "results": {
+    "unconstrained": {
+      "mode": "unconstrained",
+      "num_schemas": 30,
+      "compile_failures": 0,
+      "json_valid_rate": 0.9,
+      "schema_valid_rate": 0.7333,
+      "avg_latency_s": 6.486,
+      "tokens_per_sec": 14.19
+    },
+    "xgrammar": {
+      "mode": "xgrammar",
+      "num_schemas": 30,
+      "compile_failures": 0,
+      "json_valid_rate": 0.9,
+      "schema_valid_rate": 0.8333,
+      "avg_latency_s": 6.702,
+      "tokens_per_sec": 14.65
+    }
+  }
+}
